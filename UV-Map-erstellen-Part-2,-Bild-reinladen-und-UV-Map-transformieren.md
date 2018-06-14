@@ -73,4 +73,4 @@ Hilfreich für das Transformieren: ihr könnt unten Auswählen ob ein Rechtsklic
 
 ![...](http://www.youscreen.de/jcdymrbep02.jpg)
 
-[>> Part 3 <<](https://github.com/Evoliette/StrawberryFish/wiki/UV-Map-erstellen-Part-3,-Map-generieren-und-exportieren)
+[>> Part 3 <<](https://github.com/TheNightglow/BlenderHilfestellung/wiki/UV-Map-erstellen-Part-3,-Map-generieren-und-exportieren)
