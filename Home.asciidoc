@@ -1,4 +1,4 @@
-Welcome to the BlenderHilfestellung wiki!
+
 
 * https://github.com/TheNightglow/BlenderHilfestellung/wiki/ShortCuts[ShortCuts]
 
