@@ -1,0 +1,80 @@
+= Kamera:
+
+* Mittlere Maustaste -> rotieren
+
+* Scrollen -> Zoomen
+
+* Mittlere Maustaste & Shift -> Bewegen
+
+* 1(NUM) -> Sicht von Vorne (-Y Axe)
+
+* 3(NUM) -> Sicht von Rechts (X Axe)
+
+* 7(NUM) -> Sicht von Oben (Z Axe)
+
+* ,(Entf) -> Kamera Mittelpunkt zum Objekt
+
+* 0(NUM) -> Kamerasicht
+
+* 5(NUM) -> Perspektivwechsel (Ortho, User)
+
+
+= Auswahl
+
+* rechtsclick -> nur dieses Obj auswählen
+
+* shift rechtsclick -> zusätzlich dieses Obj auswählen/ abwählen
+
+* strg rechtsclick -> alle Obj in diesem Bereich auswählen (mit shift alle in diesem Bereich invertieren)
+
+* strg L (im Edit Mode) -> alle verlinkten Punkte auswählen
+
+* a -> alles abwählen bzw alles auswählen wenn nix ausgewählt
+
+
+= Edit und Object Mode
+
+* r -> um Sichtachse rotieren, bzw r x,y,z um x,y,z Achse rotieren
+
+* rr -> frei rotieren
+
+* s -> skallieren
+
+* g -> verschieben bzw g x,y,z auf x,y,z Achse verschieben
+
+* strg m x,y,z -> Spiegeln
+
+* shift C -> 3D Cursor auf (0,0,0) setzen
+
+
+= nur Edit Mode
+
+* e -> extrude (aus Punkt Linie ziehen, aus Edge Face ziehen)
+
+* f -> verbinden (Punkte zu Linie, Linien zu Face)
+
+* u -> unwrap optionen
+
+* strg n -> für alle makierten Faces die Normals neuberechnen 
+
+* p -> neuer Mesh aus Selection
+
+= UV Image
+
+* p -> Punkt auf Karte "pinnen"
+
+
+= nur Object Mode
+
+* strg j -> join selected meshes
+
+
+= Sonstiges
+
+* Tab -> Wechsel zwischen Edit und Object Mode
+
+* Mark Seam für UV-Map Schneidkanten, findet ihr unter Mesh/ Edges, kein voreingestellter Shortcut!
+
+* Subdivide um Element in der Mitte zu teilen, findet ihr unter Mesh/ Edges, kein voreingestellter Shortcut!
+
+(Rechtsclick auf etwas und Add Shortcut um eigenen Shortcuts dafür zu erstellen)
