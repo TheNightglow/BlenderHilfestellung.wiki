@@ -48,7 +48,7 @@ wenn alle Punkte makiert sind, können wir mit Taste U, unwrap uns eine erste UV
 
 __________________________________________
 
-[>> Part 2 <<](https://github.com/Evoliette/StrawberryFish/wiki/UV-Map-erstellen-Part-2,-Bild-reinladen-und-UV-Map-transformieren)
+[>> Part 2 <<](https://github.com/TheNightglow/BlenderHilfestellung/wiki/UV-Map-erstellen-Part-2,-Bild-reinladen-und-UV-Map-transformieren)
 
 
 
