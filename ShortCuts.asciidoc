@@ -68,6 +68,8 @@
 
 * strg j -> join selected meshes
 
+* strg a -> Rotation, Bewegung, Sklalierung aus Object Mode auf Mesh apply-en
+
 
 = Sonstiges
 
